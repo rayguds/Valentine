@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pixel Valentine Interactive</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Pixel Art -->
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="main-container">
+        <!-- HALAMAN 1: GAME MEMORY -->
+        <section id="page1" class="page active">
+            <h1 class="pixel-title">VALENTINE GAME</h1>
+            <p class="subtitle">Cocokkan semua pasangan emoji!</p>
+            <div id="game-board" class="game-grid"></div>
+        </section>
+
+        <!-- HALAMAN 2: PERTANYAAN -->
+        <section id="page2" class="page">
+            <h1 class="pixel-question">Mau Ga Jadi Valentine-ku?</h1>
+            <div class="btn-container">
+                <button id="btn-mau" class="pixel-btn btn-pink">MAU BANGETTTT</button>
+                <button id="btn-ga" class="pixel-btn btn-gray">GAAA!!!!!</button>
+            </div>
+        </section>
+
+        <!-- HALAMAN 3: SURAT CINTA -->
+        <section id="page3" class="page">
+            <div class="hearts-container" id="hearts-container"></div>
+            
+            <!-- Wrapper Envelope -->
+            <div class="envelope-wrapper" id="envelope-wrapper">
+                <div class="envelope">
+                    <div class="flap"></div>
+                    <div class="body"></div>
+                    <div class="letter" id="letter">
+                        <p class="letter-text">HALOO NADYAA-CHAN! ❤️</p>
+                        <div class="photo-placeholder">
+                            <!-- GANTI URL GAMBAR DI SINI -->
+                            <img src="muka.png" alt="Valentine Photo">
+                        </div>
+                        <p class="letter-text">Makasih ya udah mainin gamenya. Kamu adalah valentine terbaikku!</p>
+                        <p class="letter-text" style="font-size: 8px;">I Love You! Forever!</p>
+                    </div>
+                </div>
+            </div>
+            
+            <p class="click-hint">Klik amplopnya dong!</p>
+        </section>
+    </div>
+
+    <!-- Efek Suara -->
+    <audio id="click-sound" src="music.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
